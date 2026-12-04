@@ -1,2023 +1,2023 @@
 [
-    {
-        "@id": "https://notes.ross.ch/#/page/Article",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "An article, such as a news article or piece of investigative report. Newspapers and magazines have articles of many different types and this is intended to cover them all."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Article"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/Article"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/CreativeWork"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/BlogPosting",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "A blog post."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "BlogPosting"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/BlogPosting"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/SocialMediaPosting"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Book",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "An article, such as a news article or piece of investigative report. Newspapers and magazines have articles of many different types and this is intended to cover them all."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Book"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/Book"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/CreativeWork"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Boolean",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Boolean"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/Boolean"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/DataType"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Chengru%20Zhang",
-        "@type": [
-            "https://notes.ross.ch/#/page/Person"
-        ],
-        "https://notes.ross.ch/#/page/alumniof": [
-            {
-                "@id": "https://notes.ross.ch/#/page/The%20University%20of%20Hong%20Kong"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Chengru Zhang"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Class",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/sameas": [
-            {
-                "@id": "https://www.w3.org/2000/01/rdf-schema#Class"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "Defines user defined classes/types in this graph"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Class"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Class"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Class"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/CreativeWork",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/sameas": [
-            {
-                "@id": "http://dbpedia.org/ontology/Work"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "The most generic kind of creative work, including books, movies, photographs, software programs, etc."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "CreativeWork"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/CreativeWork"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Thing"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Dan%20Boneh",
-        "@type": [
-            "https://notes.ross.ch/#/page/Person"
-        ],
-        "https://notes.ross.ch/#/page/alumniof": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Stanford%20University"
-            }
-        ],
-        "https://notes.ross.ch/#/page/sameas": [
-            {
-                "@id": "https://dbpedia.org/resource/Dan_Boneh"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Dan Boneh"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/DataType",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "Provides basic data types such as integers, strings, etc. See https://www.w3.org/TR/rdf12-concepts/#section-Datatypes for additional datatypes that could be possible"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "DataType"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/DataType"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Class"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Date",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Date"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/Date"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/DataType"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/DigitalDocument",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "An electronic file or document."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "DigitalDocument"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/DigitalDocument"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/CreativeWork"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/EducationalOrganization",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "EducationalOrganization"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/EducationalOrganization"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Organization"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Jens%20Ernstberger",
-        "@type": [
-            "https://notes.ross.ch/#/page/Person"
-        ],
-        "https://notes.ross.ch/#/page/alumniof": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Technical%20University%20of%20Munich"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Jens Ernstberger"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/JournalEntry",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/sameas": [
-            {
-                "@id": "https://schema.org/BlogPosting"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "A journal entry"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "JournalEntry"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/JournalEntry"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Class"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Least%20Authority",
-        "@type": [
-            "https://notes.ross.ch/#/page/Organization"
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Least Authority"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Luca%20Ciprian",
-        "@type": [
-            "https://notes.ross.ch/#/page/Person"
-        ],
-        "https://notes.ross.ch/#/page/alumniof": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Technical%20University%20of%20Munich"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Luca Ciprian"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/May%206th%2C%202025",
-        "@type": [
-            "https://notes.ross.ch/#/page/JournalEntry"
-        ],
-        "https://notes.ross.ch/#/page/published": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/topic": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Digital-Garden"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/Linked-Data"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/Logseq"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/Networked-Thought"
-            }
-        ],
-        "https://schema.org/author": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Ross%20Chadwick"
-            }
-        ],
-        "https://schema.org/dateCreated": [
-            {
-                "@value": "06-05-2025"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "Towards publishing my notes and research as self-describing, public information."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "May 6th, 2025"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Moonmath%20Manual",
-        "@type": [
-            "https://notes.ross.ch/#/page/Note"
-        ],
-        "https://notes.ross.ch/#/page/published": [
-            {
-                "@value": "false",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/topic": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Non-interactive%20Zero-knowledge%20Proof"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/ZK-SNARK"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/learning-resource"
-            }
-        ],
-        "https://schema.org/author": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Ross%20Chadwick"
-            }
-        ],
-        "https://schema.org/dateCreated": [
-            {
-                "@value": "10-05-2025"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "Notes on moonmath manual"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Moonmath Manual"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Non-interactive%20Zero-knowledge%20Proof",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Non-interactive Zero-knowledge Proof"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "http://dbpedia.org/resource/Non-interactive_zero-knowledge_proof"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Zero%20Knowledge%20Proof"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Note",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/sameas": [
-            {
-                "@id": "https://schema.org/NoteDigitalDocument"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "A note"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Note"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Note"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/DigitalDocument"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Organization",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "An organization such as a school, NGO, corporation, club, etc."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Organization"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/Organization"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Thing"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Person",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/sameas": [
-            {
-                "@id": "http://dbpedia.org/ontology/Person"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "A person (alive, dead, undead, or fictional)."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Person"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/Person"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Thing"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Philipp%20Jovanovic",
-        "@type": [
-            "https://notes.ross.ch/#/page/Person"
-        ],
-        "https://notes.ross.ch/#/page/alumniof": [
-            {
-                "@id": "https://notes.ross.ch/#/page/University%20College%20London"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Philipp Jovanovic"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/PresentationDigitalDocument",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "A file containing slides or used for a presentation."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "PresentationDigitalDocument"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/PresentationDigitalDocument"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/DigitalDocument"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/PrivateCompany",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/sameas": [
-            {
-                "@id": "http://dbpedia.org/resource/Private_company"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "PrivateCompany"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/PrivateCompany"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Organization"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Property",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/sameas": [
-            {
-                "@id": "https://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "Defines user defined properties in this graph"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Property"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Property"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Thing"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Ross%20Chadwick",
-        "@type": [
-            "https://notes.ross.ch/#/page/Person"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Ross Chadwick"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/ScholarlyArticle",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "A scholarly article."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "ScholarlyArticle"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/ScholarlyArticle"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Article"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Sebastian%20Steinhorst",
-        "@type": [
-            "https://notes.ross.ch/#/page/Person"
-        ],
-        "https://notes.ross.ch/#/page/alumniof": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Technical%20University%20of%20Munich"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Sebastian Steinhorst"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/SocialMediaPosting",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "A post to a social media platform, including blog posts, tweets, Facebook posts, etc."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "SocialMediaPosting"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/SocialMediaPosting"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Article"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Software",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/sameas": [
-            {
-                "@id": "http://dbpedia.org/ontology/Software"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Software"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Software"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/CreativeWork"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Stanford%20University",
-        "@type": [
-            "https://notes.ross.ch/#/page/University"
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Stanford University"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/StarkWare%20Industries",
-        "@type": [
-            "https://notes.ross.ch/#/page/PrivateCompany"
-        ],
-        "https://notes.ross.ch/#/page/sameas": [
-            {
-                "@id": "https://dbpedia.org/resource/StarkWare_Industries"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "StarkWare Industries"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Starkware%20STARK%20101",
-        "@type": [
-            "https://notes.ross.ch/#/page/Note"
-        ],
-        "https://notes.ross.ch/#/page/published": [
-            {
-                "@value": "false",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/topic": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Non-interactive%20Zero-knowledge%20Proof"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/interactive-learning-resource"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/learning-resource"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/video-learning-resource"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/zk-snark"
-            }
-        ],
-        "https://schema.org/author": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Ross%20Chadwick"
-            }
-        ],
-        "https://schema.org/dateCreated": [
-            {
-                "@value": "10-05-2025"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "Notes on STARK 101."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Starkware STARK 101"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/String",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/sameas": [
-            {
-                "@id": "https://schema.org/Text"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "String"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/String"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/DataType"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/StringWithRefs",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "String that can have page references"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "StringWithRefs"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/StringWithRefs"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/DataType"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Technical%20University%20of%20Munich",
-        "@type": [
-            "https://notes.ross.ch/#/page/University"
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Technical University of Munich"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/The%20University%20of%20Hong%20Kong",
-        "@type": [
-            "https://notes.ross.ch/#/page/University"
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "The University of Hong Kong"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Thing",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "The simplest concept which all classes inherit from."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Thing"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/Thing"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/University",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/sameas": [
-            {
-                "@value": "https://schema.org/CollegeOrUniversity http://dbpedia.org/resource/University"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "A university."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "University"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/University"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/EducationalOrganization"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/University%20College%20London",
-        "@type": [
-            "https://notes.ross.ch/#/page/University"
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "University College London"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Uri",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/sameas": [
-            {
-                "@id": "https://schema.org/URL"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Uri"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Uri"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/DataType"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/ZK%20Hack",
-        "@type": [
-            "https://notes.ross.ch/#/page/Organization"
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "ZK Hack"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/ZK%20Hack%20Whiteboard%20Sessions",
-        "@type": [
-            "https://notes.ross.ch/#/page/Note"
-        ],
-        "https://notes.ross.ch/#/page/published": [
-            {
-                "@value": "false",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/topic": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Non-interactive%20Zero-knowledge%20Proof"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/interactive-learning-resource"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/learning-resource"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/video-learning-resource"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/zk-snark"
-            }
-        ],
-        "https://schema.org/author": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Ross%20Chadwick"
-            }
-        ],
-        "https://schema.org/dateCreated": [
-            {
-                "@value": "10-05-2025"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "Notes on ZK Whiteboard Sessions."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "ZK Hack Whiteboard Sessions"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Zero%20Knowledge%20Proof",
-        "@type": [
-            "https://notes.ross.ch/#/page/Class"
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Zero Knowledge Proof"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "http://dbpedia.org/resource/Zero-knowledge_proof"
-            }
-        ],
-        "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Software"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/Zero-Knowledge%20Location%20Privacy%20via%20Accurate%20Floating-Point%20SNARKs",
-        "@type": [
-            "https://notes.ross.ch/#/page/Note"
-        ],
-        "https://notes.ross.ch/#/page/published": [
-            {
-                "@value": "false",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/topic": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Location-Privacy"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/Non-interactive%20Zero-knowledge%20Proof"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/Proof-of-Proximity"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/ZK-SNARK"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/ZKLP"
-            }
-        ],
-        "https://schema.org/author": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Ross%20Chadwick"
-            }
-        ],
-        "https://schema.org/dateCreated": [
-            {
-                "@value": "08-05-2025"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "Notes on the paper \"Zero-Knowledge Location Privacy via Accurate Floating-Point SNARKs\""
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "Zero-Knowledge Location Privacy via Accurate Floating-Point SNARKs"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/abstract",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/String"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "abstract"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/abstract"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/alumniOf",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/EducationalOrganization"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/Organization"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "An organization that the person is an alumni of."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "alumniOf"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/alumniOf"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/author",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Organization"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/Person"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "author"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/author"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/bookedition",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/String"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "bookedition"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/bookEdition"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/contributor",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Organization"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/Person"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "contributor"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "http://schema.org/contributor"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/datecreated",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Date"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "datecreated"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/dateCreated"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/datepublished",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Date"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "datepublished"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/datePublished"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/description",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/StringWithRefs"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "description"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/description"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/doi",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/String"
-            }
-        ],
-        "https://notes.ross.ch/#/page/unique": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "Digital Object Identifier (DOI) for a resource."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "doi"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/doi"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/domainincludes",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/domainIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Property"
-            }
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Class"
-            }
-        ],
-        "https://notes.ross.ch/#/page/sameas": [
-            {
-                "@id": "https://schema.org/domainIncludes"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "A more useful version of rdfs:domain as it can be one of multiple values"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "domainincludes"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/domainIncludes"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/file",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/StringWithRefs"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "file"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/file"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/file-path",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/String"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "file-path"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/file-path"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/hls__STARK101-Part1_1746902548323_0",
-        "@type": [
-            "https://notes.ross.ch/#/page/PresentationDigitalDocument"
-        ],
-        "https://notes.ross.ch/#/page/file": [
-            {
-                "@value": "[STARK101-Part1_1746902548323_0.pdf](../assets/STARK101-Part1_1746902548323_0.pdf)"
-            }
-        ],
-        "https://notes.ross.ch/#/page/file-path": [
-            {
-                "@value": "../assets/STARK101-Part1_1746902548323_0.pdf"
-            }
-        ],
-        "https://schema.org/author": [
-            {
-                "@id": "https://notes.ross.ch/#/page/StarkWare%20Industries"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "Statement, LDE and Commitment"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "hls__STARK101-Part1_1746902548323_0"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/hls__Zero-Knowledge_Location_Privacy_2404.14983v2_1746716776817_0",
-        "http://schema.org/contributor": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Luca%20Ciprian"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/Philipp%20Jovanovic"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/Sebastian%20Steinhorst"
-            }
-        ],
-        "@type": [
-            "https://notes.ross.ch/#/page/ScholarlyArticle"
-        ],
-        "https://notes.ross.ch/#/page/doi": [
-            {
-                "@value": "arXiv:2404.14983"
-            }
-        ],
-        "https://notes.ross.ch/#/page/file": [
-            {
-                "@value": "[Zero-Knowledge_Location_Privacy_2404.14983v2_1746716776817_0.pdf](../assets/Zero-Knowledge_Location_Privacy_2404.14983v2_1746716776817_0.pdf)"
-            }
-        ],
-        "https://notes.ross.ch/#/page/file-path": [
-            {
-                "@value": "../assets/Zero-Knowledge_Location_Privacy_2404.14983v2_1746716776817_0.pdf"
-            }
-        ],
-        "https://schema.org/abstract": [
-            {
-                "@value": "We introduce Zero-Knowledge Location Privacy (ZKLP), enabling users to prove to third parties that they are within a specified geographical region while not disclosing their exact location. ZKLP supports varying levels of granularity, allowing for customization depending on the use case. To realize ZKLP, we introduce the first set of Zero-Knowledge Proof (ZKP) circuits that are fully compliant to the IEEE 754 standard for floating-point arithmetic. Our results demonstrate that our floating point circuits amortize efficiently, requiring only 64 constraints per operation for 2 15 single-precision floating-point multiplications. We utilize our floating point implementation to realize the ZKLP paradigm. In comparison to a baseline, we find that our optimized implementation has 15.9× less constraints utilizing single precision floating-point values, and 12.2× less constraints when utilizing double precision floating-point values. We demonstrate the practicability of ZKLP by building a protocol for privacy preserving peer-to-peer proximity testing — Alice can test if she is close to Bob by receiving a single message, without either party revealing any other information about their location. In such a setting, Bob can create a proof of (non-)proximity in 0.26 s, whereas Alice can verify her distance to about 470 peers per second."
-            }
-        ],
-        "https://schema.org/author": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Chengru%20Zhang"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/Jens%20Ernstberger"
-            }
-        ],
-        "https://schema.org/datePublished": [
-            {
-                "@value": "23-04-2024"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "hls__Zero-Knowledge_Location_Privacy_2404.14983v2_1746716776817_0"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/hls__moonmath-v1.1.5_1746894282402_0",
-        "@type": [
-            "https://notes.ross.ch/#/page/Book"
-        ],
-        "https://notes.ross.ch/#/page/file": [
-            {
-                "@value": "[moonmath-v1.1.5_1746894282402_0.pdf](../assets/moonmath-v1.1.5_1746894282402_0.pdf)"
-            }
-        ],
-        "https://notes.ross.ch/#/page/file-path": [
-            {
-                "@value": "../assets/moonmath-v1.1.5_1746894282402_0.pdf"
-            }
-        ],
-        "https://schema.org/author": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Least%20Authority"
-            }
-        ],
-        "https://schema.org/bookEdition": [
-            {
-                "@value": "v1.1.5"
-            }
-        ],
-        "https://schema.org/datePublished": [
-            {
-                "@value": "11-06-2024"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "A resource for anyone interested in understanding and unlocking the potential of zk-SNARKs, from beginners to experts."
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "hls__moonmath-v1.1.5_1746894282402_0"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/hls__zk_whiteboard_segment1_1746895258465_0",
-        "@type": [
-            "https://notes.ross.ch/#/page/PresentationDigitalDocument"
-        ],
-        "https://notes.ross.ch/#/page/file": [
-            {
-                "@value": "[zk_whiteboard_segment1_1746895258465_0.pdf](../assets/zk_whiteboard_segment1_1746895258465_0.pdf)"
-            }
-        ],
-        "https://notes.ross.ch/#/page/file-path": [
-            {
-                "@value": "../assets/zk_whiteboard_segment1_1746895258465_0.pdf"
-            }
-        ],
-        "https://schema.org/author": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Dan%20Boneh"
-            },
-            {
-                "@id": "https://notes.ross.ch/#/page/ZK%20Hack"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "hls__zk_whiteboard_segment1_1746895258465_0"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/parent",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/domainIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Class"
-            }
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Class"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "Used to connect a class with its parent class"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "parent"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://www.w3.org/2000/01/rdf-schema#subClassOf"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/published",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Boolean"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "published"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/published"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/rangeincludes",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/domainIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Property"
-            }
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Class"
-            }
-        ],
-        "https://notes.ross.ch/#/page/sameas": [
-            {
-                "@id": "https://schema.org/rangeIncludes"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "List of values a property can have"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "rangeincludes"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/rangeIncludes"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/sameAs",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Uri"
-            }
-        ],
-        "https://schema.org/description": [
-            {
-                "@value": "Indicates that two URIs are equivalent"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "sameAs"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://www.w3.org/2002/07/owl#sameAs"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/topic",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/StringWithRefs"
-            }
-        ],
-        "https://notes.ross.ch/#/page/sameas": [
-            {
-                "@id": "https://schema.org/about"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "topic"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/topic"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/type",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Class"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "type"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/unique",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/domainIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Property"
-            }
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Boolean"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "unique"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://notes.ross.ch/#/page/unique"
-            }
-        ]
-    },
-    {
-        "@id": "https://notes.ross.ch/#/page/url",
-        "@type": [
-            "https://notes.ross.ch/#/page/Property"
-        ],
-        "https://notes.ross.ch/#/page/exclude-from-graph-view": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://notes.ross.ch/#/page/rangeIncludes": [
-            {
-                "@id": "https://notes.ross.ch/#/page/Uri"
-            }
-        ],
-        "https://notes.ross.ch/#/page/unique": [
-            {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            }
-        ],
-        "https://schema.org/name": [
-            {
-                "@value": "url"
-            }
-        ],
-        "https://schema.org/url": [
-            {
-                "@id": "https://schema.org/url"
-            }
-        ]
-    }
+  {
+    "@id": "https://notes.ross.ch/#/page/Article",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "An article, such as a news article or piece of investigative report. Newspapers and magazines have articles of many different types and this is intended to cover them all."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Article"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/Article"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/CreativeWork"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/BlogPosting",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "A blog post."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "BlogPosting"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/BlogPosting"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/SocialMediaPosting"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Book",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "An article, such as a news article or piece of investigative report. Newspapers and magazines have articles of many different types and this is intended to cover them all."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Book"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/Book"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/CreativeWork"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Boolean",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Boolean"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/Boolean"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/DataType"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Chengru%20Zhang",
+    "@type": [
+      "https://notes.ross.ch/#/page/Person"
+    ],
+    "https://notes.ross.ch/#/page/alumniof": [
+      {
+        "@id": "https://notes.ross.ch/#/page/The%20University%20of%20Hong%20Kong"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Chengru Zhang"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Class",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/sameas": [
+      {
+        "@id": "https://www.w3.org/2000/01/rdf-schema#Class"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "Defines user defined classes/types in this graph"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Class"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Class"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Class"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/CreativeWork",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/sameas": [
+      {
+        "@id": "http://dbpedia.org/ontology/Work"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "The most generic kind of creative work, including books, movies, photographs, software programs, etc."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "CreativeWork"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/CreativeWork"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Thing"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Dan%20Boneh",
+    "@type": [
+      "https://notes.ross.ch/#/page/Person"
+    ],
+    "https://notes.ross.ch/#/page/alumniof": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Stanford%20University"
+      }
+    ],
+    "https://notes.ross.ch/#/page/sameas": [
+      {
+        "@id": "https://dbpedia.org/resource/Dan_Boneh"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Dan Boneh"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/DataType",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "Provides basic data types such as integers, strings, etc. See https://www.w3.org/TR/rdf12-concepts/#section-Datatypes for additional datatypes that could be possible"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "DataType"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/DataType"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Class"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Date",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Date"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/Date"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/DataType"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/DigitalDocument",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "An electronic file or document."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "DigitalDocument"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/DigitalDocument"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/CreativeWork"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/EducationalOrganization",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "EducationalOrganization"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/EducationalOrganization"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Organization"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Jens%20Ernstberger",
+    "@type": [
+      "https://notes.ross.ch/#/page/Person"
+    ],
+    "https://notes.ross.ch/#/page/alumniof": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Technical%20University%20of%20Munich"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Jens Ernstberger"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/JournalEntry",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/sameas": [
+      {
+        "@id": "https://schema.org/BlogPosting"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "A journal entry"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "JournalEntry"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/JournalEntry"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Class"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Least%20Authority",
+    "@type": [
+      "https://notes.ross.ch/#/page/Organization"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Least Authority"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Luca%20Ciprian",
+    "@type": [
+      "https://notes.ross.ch/#/page/Person"
+    ],
+    "https://notes.ross.ch/#/page/alumniof": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Technical%20University%20of%20Munich"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Luca Ciprian"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/May%206th%2C%202025",
+    "@type": [
+      "https://notes.ross.ch/#/page/JournalEntry"
+    ],
+    "https://notes.ross.ch/#/page/published": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/topic": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Digital-Garden"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/Linked-Data"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/Logseq"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/Networked-Thought"
+      }
+    ],
+    "https://schema.org/author": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Ross%20Chadwick"
+      }
+    ],
+    "https://schema.org/dateCreated": [
+      {
+        "@value": "06-05-2025"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "Towards publishing my notes and research as self-describing, public information."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "May 6th, 2025"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Moonmath%20Manual",
+    "@type": [
+      "https://notes.ross.ch/#/page/Note"
+    ],
+    "https://notes.ross.ch/#/page/published": [
+      {
+        "@value": "false",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/topic": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Non-interactive%20Zero-knowledge%20Proof"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/ZK-SNARK"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/learning-resource"
+      }
+    ],
+    "https://schema.org/author": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Ross%20Chadwick"
+      }
+    ],
+    "https://schema.org/dateCreated": [
+      {
+        "@value": "10-05-2025"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "Notes on moonmath manual"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Moonmath Manual"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Non-interactive%20Zero-knowledge%20Proof",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Non-interactive Zero-knowledge Proof"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "http://dbpedia.org/resource/Non-interactive_zero-knowledge_proof"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Zero%20Knowledge%20Proof"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Note",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/sameas": [
+      {
+        "@id": "https://schema.org/NoteDigitalDocument"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "A note"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Note"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Note"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/DigitalDocument"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Organization",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "An organization such as a school, NGO, corporation, club, etc."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Organization"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/Organization"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Thing"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Person",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/sameas": [
+      {
+        "@id": "http://dbpedia.org/ontology/Person"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "A person (alive, dead, undead, or fictional)."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Person"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/Person"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Thing"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Philipp%20Jovanovic",
+    "@type": [
+      "https://notes.ross.ch/#/page/Person"
+    ],
+    "https://notes.ross.ch/#/page/alumniof": [
+      {
+        "@id": "https://notes.ross.ch/#/page/University%20College%20London"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Philipp Jovanovic"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/PresentationDigitalDocument",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "A file containing slides or used for a presentation."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "PresentationDigitalDocument"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/PresentationDigitalDocument"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/DigitalDocument"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/PrivateCompany",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/sameas": [
+      {
+        "@id": "http://dbpedia.org/resource/Private_company"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "PrivateCompany"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/PrivateCompany"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Organization"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Property",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/sameas": [
+      {
+        "@id": "https://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "Defines user defined properties in this graph"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Property"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Property"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Thing"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Ross%20Chadwick",
+    "@type": [
+      "https://notes.ross.ch/#/page/Person"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Ross Chadwick"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/ScholarlyArticle",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "A scholarly article."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "ScholarlyArticle"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/ScholarlyArticle"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Article"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Sebastian%20Steinhorst",
+    "@type": [
+      "https://notes.ross.ch/#/page/Person"
+    ],
+    "https://notes.ross.ch/#/page/alumniof": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Technical%20University%20of%20Munich"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Sebastian Steinhorst"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/SocialMediaPosting",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "A post to a social media platform, including blog posts, tweets, Facebook posts, etc."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "SocialMediaPosting"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/SocialMediaPosting"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Article"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Software",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/sameas": [
+      {
+        "@id": "http://dbpedia.org/ontology/Software"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Software"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Software"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/CreativeWork"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Stanford%20University",
+    "@type": [
+      "https://notes.ross.ch/#/page/University"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Stanford University"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/StarkWare%20Industries",
+    "@type": [
+      "https://notes.ross.ch/#/page/PrivateCompany"
+    ],
+    "https://notes.ross.ch/#/page/sameas": [
+      {
+        "@id": "https://dbpedia.org/resource/StarkWare_Industries"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "StarkWare Industries"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Starkware%20STARK%20101",
+    "@type": [
+      "https://notes.ross.ch/#/page/Note"
+    ],
+    "https://notes.ross.ch/#/page/published": [
+      {
+        "@value": "false",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/topic": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Non-interactive%20Zero-knowledge%20Proof"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/interactive-learning-resource"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/learning-resource"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/video-learning-resource"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/zk-snark"
+      }
+    ],
+    "https://schema.org/author": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Ross%20Chadwick"
+      }
+    ],
+    "https://schema.org/dateCreated": [
+      {
+        "@value": "10-05-2025"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "Notes on STARK 101."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Starkware STARK 101"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/String",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/sameas": [
+      {
+        "@id": "https://schema.org/Text"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "String"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/String"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/DataType"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/StringWithRefs",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "String that can have page references"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "StringWithRefs"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/StringWithRefs"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/DataType"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Technical%20University%20of%20Munich",
+    "@type": [
+      "https://notes.ross.ch/#/page/University"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Technical University of Munich"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/The%20University%20of%20Hong%20Kong",
+    "@type": [
+      "https://notes.ross.ch/#/page/University"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "The University of Hong Kong"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Thing",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "The simplest concept which all classes inherit from."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Thing"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/Thing"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/University",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/sameas": [
+      {
+        "@value": "https://schema.org/CollegeOrUniversity http://dbpedia.org/resource/University"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "A university."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "University"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/University"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/EducationalOrganization"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/University%20College%20London",
+    "@type": [
+      "https://notes.ross.ch/#/page/University"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "University College London"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Uri",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/sameas": [
+      {
+        "@id": "https://schema.org/URL"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Uri"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Uri"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/DataType"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/ZK%20Hack",
+    "@type": [
+      "https://notes.ross.ch/#/page/Organization"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "ZK Hack"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/ZK%20Hack%20Whiteboard%20Sessions",
+    "@type": [
+      "https://notes.ross.ch/#/page/Note"
+    ],
+    "https://notes.ross.ch/#/page/published": [
+      {
+        "@value": "false",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/topic": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Non-interactive%20Zero-knowledge%20Proof"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/interactive-learning-resource"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/learning-resource"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/video-learning-resource"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/zk-snark"
+      }
+    ],
+    "https://schema.org/author": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Ross%20Chadwick"
+      }
+    ],
+    "https://schema.org/dateCreated": [
+      {
+        "@value": "10-05-2025"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "Notes on ZK Whiteboard Sessions."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "ZK Hack Whiteboard Sessions"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Zero%20Knowledge%20Proof",
+    "@type": [
+      "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Zero Knowledge Proof"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "http://dbpedia.org/resource/Zero-knowledge_proof"
+      }
+    ],
+    "https://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Software"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/Zero-Knowledge%20Location%20Privacy%20via%20Accurate%20Floating-Point%20SNARKs",
+    "@type": [
+      "https://notes.ross.ch/#/page/Note"
+    ],
+    "https://notes.ross.ch/#/page/published": [
+      {
+        "@value": "false",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/topic": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Location-Privacy"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/Non-interactive%20Zero-knowledge%20Proof"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/Proof-of-Proximity"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/ZK-SNARK"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/ZKLP"
+      }
+    ],
+    "https://schema.org/author": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Ross%20Chadwick"
+      }
+    ],
+    "https://schema.org/dateCreated": [
+      {
+        "@value": "08-05-2025"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "Notes on the paper \"Zero-Knowledge Location Privacy via Accurate Floating-Point SNARKs\""
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "Zero-Knowledge Location Privacy via Accurate Floating-Point SNARKs"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/abstract",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/String"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "abstract"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/abstract"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/alumniOf",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/EducationalOrganization"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/Organization"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "An organization that the person is an alumni of."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "alumniOf"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/alumniOf"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/author",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Organization"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/Person"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "author"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/author"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/bookedition",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/String"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "bookedition"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/bookEdition"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/contributor",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Organization"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/Person"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "contributor"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "http://schema.org/contributor"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/datecreated",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Date"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "datecreated"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/dateCreated"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/datepublished",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Date"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "datepublished"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/datePublished"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/description",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/StringWithRefs"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "description"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/description"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/doi",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/String"
+      }
+    ],
+    "https://notes.ross.ch/#/page/unique": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "Digital Object Identifier (DOI) for a resource."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "doi"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/doi"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/domainincludes",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/domainIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Property"
+      }
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Class"
+      }
+    ],
+    "https://notes.ross.ch/#/page/sameas": [
+      {
+        "@id": "https://schema.org/domainIncludes"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "A more useful version of rdfs:domain as it can be one of multiple values"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "domainincludes"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/domainIncludes"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/file",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/StringWithRefs"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "file"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/file"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/file-path",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/String"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "file-path"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/file-path"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/hls__STARK101-Part1_1746902548323_0",
+    "@type": [
+      "https://notes.ross.ch/#/page/PresentationDigitalDocument"
+    ],
+    "https://notes.ross.ch/#/page/file": [
+      {
+        "@value": "[STARK101-Part1_1746902548323_0.pdf](../assets/STARK101-Part1_1746902548323_0.pdf)"
+      }
+    ],
+    "https://notes.ross.ch/#/page/file-path": [
+      {
+        "@value": "../assets/STARK101-Part1_1746902548323_0.pdf"
+      }
+    ],
+    "https://schema.org/author": [
+      {
+        "@id": "https://notes.ross.ch/#/page/StarkWare%20Industries"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "Statement, LDE and Commitment"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "hls__STARK101-Part1_1746902548323_0"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/hls__Zero-Knowledge_Location_Privacy_2404.14983v2_1746716776817_0",
+    "http://schema.org/contributor": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Luca%20Ciprian"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/Philipp%20Jovanovic"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/Sebastian%20Steinhorst"
+      }
+    ],
+    "@type": [
+      "https://notes.ross.ch/#/page/ScholarlyArticle"
+    ],
+    "https://notes.ross.ch/#/page/doi": [
+      {
+        "@value": "arXiv:2404.14983"
+      }
+    ],
+    "https://notes.ross.ch/#/page/file": [
+      {
+        "@value": "[Zero-Knowledge_Location_Privacy_2404.14983v2_1746716776817_0.pdf](../assets/Zero-Knowledge_Location_Privacy_2404.14983v2_1746716776817_0.pdf)"
+      }
+    ],
+    "https://notes.ross.ch/#/page/file-path": [
+      {
+        "@value": "../assets/Zero-Knowledge_Location_Privacy_2404.14983v2_1746716776817_0.pdf"
+      }
+    ],
+    "https://schema.org/abstract": [
+      {
+        "@value": "We introduce Zero-Knowledge Location Privacy (ZKLP), enabling users to prove to third parties that they are within a specified geographical region while not disclosing their exact location. ZKLP supports varying levels of granularity, allowing for customization depending on the use case. To realize ZKLP, we introduce the first set of Zero-Knowledge Proof (ZKP) circuits that are fully compliant to the IEEE 754 standard for floating-point arithmetic. Our results demonstrate that our floating point circuits amortize efficiently, requiring only 64 constraints per operation for 2 15 single-precision floating-point multiplications. We utilize our floating point implementation to realize the ZKLP paradigm. In comparison to a baseline, we find that our optimized implementation has 15.9× less constraints utilizing single precision floating-point values, and 12.2× less constraints when utilizing double precision floating-point values. We demonstrate the practicability of ZKLP by building a protocol for privacy preserving peer-to-peer proximity testing — Alice can test if she is close to Bob by receiving a single message, without either party revealing any other information about their location. In such a setting, Bob can create a proof of (non-)proximity in 0.26 s, whereas Alice can verify her distance to about 470 peers per second."
+      }
+    ],
+    "https://schema.org/author": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Chengru%20Zhang"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/Jens%20Ernstberger"
+      }
+    ],
+    "https://schema.org/datePublished": [
+      {
+        "@value": "23-04-2024"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "hls__Zero-Knowledge_Location_Privacy_2404.14983v2_1746716776817_0"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/hls__moonmath-v1.1.5_1746894282402_0",
+    "@type": [
+      "https://notes.ross.ch/#/page/Book"
+    ],
+    "https://notes.ross.ch/#/page/file": [
+      {
+        "@value": "[moonmath-v1.1.5_1746894282402_0.pdf](../assets/moonmath-v1.1.5_1746894282402_0.pdf)"
+      }
+    ],
+    "https://notes.ross.ch/#/page/file-path": [
+      {
+        "@value": "../assets/moonmath-v1.1.5_1746894282402_0.pdf"
+      }
+    ],
+    "https://schema.org/author": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Least%20Authority"
+      }
+    ],
+    "https://schema.org/bookEdition": [
+      {
+        "@value": "v1.1.5"
+      }
+    ],
+    "https://schema.org/datePublished": [
+      {
+        "@value": "11-06-2024"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "A resource for anyone interested in understanding and unlocking the potential of zk-SNARKs, from beginners to experts."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "hls__moonmath-v1.1.5_1746894282402_0"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/hls__zk_whiteboard_segment1_1746895258465_0",
+    "@type": [
+      "https://notes.ross.ch/#/page/PresentationDigitalDocument"
+    ],
+    "https://notes.ross.ch/#/page/file": [
+      {
+        "@value": "[zk_whiteboard_segment1_1746895258465_0.pdf](../assets/zk_whiteboard_segment1_1746895258465_0.pdf)"
+      }
+    ],
+    "https://notes.ross.ch/#/page/file-path": [
+      {
+        "@value": "../assets/zk_whiteboard_segment1_1746895258465_0.pdf"
+      }
+    ],
+    "https://schema.org/author": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Dan%20Boneh"
+      },
+      {
+        "@id": "https://notes.ross.ch/#/page/ZK%20Hack"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "hls__zk_whiteboard_segment1_1746895258465_0"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/parent",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/domainIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Class"
+      }
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Class"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "Used to connect a class with its parent class"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "parent"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://www.w3.org/2000/01/rdf-schema#subClassOf"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/published",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Boolean"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "published"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/published"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/rangeincludes",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/domainIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Property"
+      }
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Class"
+      }
+    ],
+    "https://notes.ross.ch/#/page/sameas": [
+      {
+        "@id": "https://schema.org/rangeIncludes"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "List of values a property can have"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "rangeincludes"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/rangeIncludes"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/sameAs",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Uri"
+      }
+    ],
+    "https://schema.org/description": [
+      {
+        "@value": "Indicates that two URIs are equivalent"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "sameAs"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://www.w3.org/2002/07/owl#sameAs"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/topic",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/StringWithRefs"
+      }
+    ],
+    "https://notes.ross.ch/#/page/sameas": [
+      {
+        "@id": "https://schema.org/about"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "topic"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/topic"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/type",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Class"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "type"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/unique",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/domainIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Property"
+      }
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Boolean"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "unique"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://notes.ross.ch/#/page/unique"
+      }
+    ]
+  },
+  {
+    "@id": "https://notes.ross.ch/#/page/url",
+    "@type": [
+      "https://notes.ross.ch/#/page/Property"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://notes.ross.ch/#/page/rangeIncludes": [
+      {
+        "@id": "https://notes.ross.ch/#/page/Uri"
+      }
+    ],
+    "https://notes.ross.ch/#/page/unique": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "url"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@id": "https://schema.org/url"
+      }
+    ]
+  }
 ]
