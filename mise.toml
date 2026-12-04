@@ -1,0 +1,14 @@
+[tools]
+biome = "latest"
+cljstyle = "latest"
+hk = "latest"
+jactionlint = "latest"
+pkl = "latest"
+rumdl = "latest"
+taplo = "latest"
+typos = "latest"
+yamlfmt = "latest"
+zizmor = "latest"
+
+[settings]
+lockfile = true
