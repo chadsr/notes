@@ -1,23 +1,29 @@
 name: Publish
 on:
-  workflow_run:
-    workflows: ['CI']
-    types: [completed]
-    conclusion: success
-    branches:
-      - 'main'
+  workflow_call:
+    secrets:
+      CLOUDFLARE_ACCOUNT_ID:
+        required: true
+      CLOUDFLARE_API_TOKEN:
+        required: true
+concurrency:
+  group: Publish-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
   deploy:
     runs-on: ubuntu-latest
     name: Publish Logseq SPA
+    timeout-minutes: 30
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
       - name: Build
-        uses: logseq/publish-spa@v0.3.1
+        uses: logseq/publish-spa@3fa40f2288e96b5927037610e2445f892a438d79 # v0.3.1
         with:
           theme-mode: dark
           accent-color: purple
@@ -27,7 +33,7 @@ jobs:
           git status -s
           ls dist/
       - name: Setup Node.js
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           cache: 'npm'
           node-version: 'latest'
@@ -42,26 +48,31 @@ jobs:
   publish-data:
     runs-on: ubuntu-latest
     name: Publish Linked Data
+    timeout-minutes: 30
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          ref: ${{ github.head_ref }}
-      - uses: actions/setup-node@v7
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           cache: 'npm'
           node-version: 'latest'
           check-latest: true
       - name: Export graph as RDF
-        uses: logseq/rdf-export@v0.2.1
+        uses: logseq/rdf-export@3a11bf071e320cb4e014e697edf6911aa5f05208 # v0.2.1
         with:
           rdfFile: notes.nq
       - name: Convert N-Quads to JSON-LD
         run: |
           npm ci
           npm run convert
-      - uses: stefanzweifel/git-auto-commit-action@v7
+      # git-auto-commit pushes with the token from GH_TOKEN, not credentials stored by checkout
+      - run: git config --global credential.https://github.com.helper '!gh auth git-credential'
+      - uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           file_pattern: 'notes.nq notes.jsonld'
           commit_message: 'Update linked data'
