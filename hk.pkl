@@ -1,0 +1,36 @@
+amends "hk:/Config.pkl"
+
+import "hk:/Builtins.pkl"
+// Using a coding agent? See https://hk.jdx.dev/agents
+
+local linters = new Mapping {
+  ["mise"] = Builtins.mise
+  ["mixed-line-ending"] = Builtins.mixed_line_ending
+  ["pkl-format"] = Builtins.pkl_format
+  ["jactionlint"] = Builtins.jactionlint
+  // hk doesn't add node_modules/.bin to PATH, so run the project's own tsc through npx
+  ["tsc"] = (Builtins.tsc) {
+    check = "npx --no-install tsc --noEmit -p {{workspace_indicator}}"
+  }
+  ["detect-private-key"] = Builtins.detect_private_key
+  ["zizmor"] = Builtins.zizmor
+  ["trailing-whitespace"] = Builtins.trailing_whitespace
+  ["check-added-large-files"] = (Builtins.check_added_large_files) {
+    check = "hk util check-added-large-files --maxkb 27000 {{files}}"
+  }
+  ["typos"] = (Builtins.typos) {
+    apply_check_diff = false
+    fix = "typos --force-exclude {{files}}"
+  }
+  ["biome"] = (Builtins.biome) {
+    // Also format json(c)
+    glob = List("**/*.js", "**/*.jsx", "**/*.ts", "**/*.tsx", "**/*.json", "**/*.jsonc")
+  }
+  ["cljstyle"] = new Step {
+    glob = List("**/*.clj", "**/*.cljc", "**/*.edn")
+    check = "cljstyle check {{files}}"
+    fix = "cljstyle fix {{files}}"
+  }
+}
+
+steps = linters
