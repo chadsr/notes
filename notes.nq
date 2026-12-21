@@ -54,11 +54,13 @@
 <https://notes.ross.ch/#/page/Date> <https://schema.org/url> <https://schema.org/Date> .
 <https://notes.ross.ch/#/page/Date> <https://www.w3.org/2000/01/rdf-schema#subClassOf> <https://notes.ross.ch/#/page/DataType> .
 <https://notes.ross.ch/#/page/DigitalDocument> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://notes.ross.ch/#/page/Class> .
+<https://notes.ross.ch/#/page/DigitalDocument> <https://notes.ross.ch/#/page/exclude-from-graph-view> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://notes.ross.ch/#/page/DigitalDocument> <https://schema.org/description> "An electronic file or document." .
 <https://notes.ross.ch/#/page/DigitalDocument> <https://schema.org/name> "DigitalDocument" .
 <https://notes.ross.ch/#/page/DigitalDocument> <https://schema.org/url> <https://schema.org/DigitalDocument> .
 <https://notes.ross.ch/#/page/DigitalDocument> <https://www.w3.org/2000/01/rdf-schema#subClassOf> <https://notes.ross.ch/#/page/CreativeWork> .
 <https://notes.ross.ch/#/page/EducationalOrganization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://notes.ross.ch/#/page/Class> .
+<https://notes.ross.ch/#/page/EducationalOrganization> <https://notes.ross.ch/#/page/exclude-from-graph-view> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://notes.ross.ch/#/page/EducationalOrganization> <https://schema.org/name> "EducationalOrganization" .
 <https://notes.ross.ch/#/page/EducationalOrganization> <https://schema.org/url> <https://schema.org/EducationalOrganization> .
 <https://notes.ross.ch/#/page/EducationalOrganization> <https://www.w3.org/2000/01/rdf-schema#subClassOf> <https://notes.ross.ch/#/page/Organization> .
@@ -100,12 +102,14 @@
 <https://notes.ross.ch/#/page/Non-interactive%20Zero-knowledge%20Proof> <https://schema.org/url> <http://dbpedia.org/resource/Non-interactive_zero-knowledge_proof> .
 <https://notes.ross.ch/#/page/Non-interactive%20Zero-knowledge%20Proof> <https://www.w3.org/2000/01/rdf-schema#subClassOf> <https://notes.ross.ch/#/page/Zero%20Knowledge%20Proof> .
 <https://notes.ross.ch/#/page/Note> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://notes.ross.ch/#/page/Class> .
+<https://notes.ross.ch/#/page/Note> <https://notes.ross.ch/#/page/exclude-from-graph-view> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://notes.ross.ch/#/page/Note> <https://notes.ross.ch/#/page/sameas> <https://schema.org/NoteDigitalDocument> .
 <https://notes.ross.ch/#/page/Note> <https://schema.org/description> "A note" .
 <https://notes.ross.ch/#/page/Note> <https://schema.org/name> "Note" .
 <https://notes.ross.ch/#/page/Note> <https://schema.org/url> <https://notes.ross.ch/#/page/Note> .
 <https://notes.ross.ch/#/page/Note> <https://www.w3.org/2000/01/rdf-schema#subClassOf> <https://notes.ross.ch/#/page/DigitalDocument> .
 <https://notes.ross.ch/#/page/Organization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://notes.ross.ch/#/page/Class> .
+<https://notes.ross.ch/#/page/Organization> <https://notes.ross.ch/#/page/exclude-from-graph-view> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://notes.ross.ch/#/page/Organization> <https://schema.org/description> "An organization such as a school, NGO, corporation, club, etc." .
 <https://notes.ross.ch/#/page/Organization> <https://schema.org/name> "Organization" .
 <https://notes.ross.ch/#/page/Organization> <https://schema.org/url> <https://schema.org/Organization> .
@@ -126,6 +130,7 @@
 <https://notes.ross.ch/#/page/PresentationDigitalDocument> <https://schema.org/url> <https://schema.org/PresentationDigitalDocument> .
 <https://notes.ross.ch/#/page/PresentationDigitalDocument> <https://www.w3.org/2000/01/rdf-schema#subClassOf> <https://notes.ross.ch/#/page/DigitalDocument> .
 <https://notes.ross.ch/#/page/PrivateCompany> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://notes.ross.ch/#/page/Class> .
+<https://notes.ross.ch/#/page/PrivateCompany> <https://notes.ross.ch/#/page/exclude-from-graph-view> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://notes.ross.ch/#/page/PrivateCompany> <https://notes.ross.ch/#/page/sameas> <http://dbpedia.org/resource/Private_company> .
 <https://notes.ross.ch/#/page/PrivateCompany> <https://schema.org/name> "PrivateCompany" .
 <https://notes.ross.ch/#/page/PrivateCompany> <https://schema.org/url> <https://notes.ross.ch/#/page/PrivateCompany> .
@@ -156,6 +161,7 @@
 <https://notes.ross.ch/#/page/SocialMediaPosting> <https://schema.org/url> <https://schema.org/SocialMediaPosting> .
 <https://notes.ross.ch/#/page/SocialMediaPosting> <https://www.w3.org/2000/01/rdf-schema#subClassOf> <https://notes.ross.ch/#/page/Article> .
 <https://notes.ross.ch/#/page/Software> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://notes.ross.ch/#/page/Class> .
+<https://notes.ross.ch/#/page/Software> <https://notes.ross.ch/#/page/exclude-from-graph-view> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://notes.ross.ch/#/page/Software> <https://notes.ross.ch/#/page/sameas> <http://dbpedia.org/ontology/Software> .
 <https://notes.ross.ch/#/page/Software> <https://schema.org/name> "Software" .
 <https://notes.ross.ch/#/page/Software> <https://schema.org/url> <https://notes.ross.ch/#/page/Software> .
@@ -198,6 +204,7 @@
 <https://notes.ross.ch/#/page/Thing> <https://schema.org/name> "Thing" .
 <https://notes.ross.ch/#/page/Thing> <https://schema.org/url> <https://schema.org/Thing> .
 <https://notes.ross.ch/#/page/University> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://notes.ross.ch/#/page/Class> .
+<https://notes.ross.ch/#/page/University> <https://notes.ross.ch/#/page/exclude-from-graph-view> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://notes.ross.ch/#/page/University> <https://notes.ross.ch/#/page/sameas> "https://schema.org/CollegeOrUniversity http://dbpedia.org/resource/University" .
 <https://notes.ross.ch/#/page/University> <https://schema.org/description> "A university." .
 <https://notes.ross.ch/#/page/University> <https://schema.org/name> "University" .

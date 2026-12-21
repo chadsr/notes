@@ -297,6 +297,12 @@
     "@type": [
       "https://notes.ross.ch/#/page/Class"
     ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
     "https://schema.org/description": [
       {
         "@value": "An electronic file or document."
@@ -322,6 +328,12 @@
     "@id": "https://notes.ross.ch/#/page/EducationalOrganization",
     "@type": [
       "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
     ],
     "https://schema.org/name": [
       {
@@ -528,6 +540,12 @@
     "@type": [
       "https://notes.ross.ch/#/page/Class"
     ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
     "https://notes.ross.ch/#/page/sameas": [
       {
         "@id": "https://schema.org/NoteDigitalDocument"
@@ -558,6 +576,12 @@
     "@id": "https://notes.ross.ch/#/page/Organization",
     "@type": [
       "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
     ],
     "https://schema.org/description": [
       {
@@ -663,6 +687,12 @@
     "@id": "https://notes.ross.ch/#/page/PrivateCompany",
     "@type": [
       "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
     ],
     "https://notes.ross.ch/#/page/sameas": [
       {
@@ -823,6 +853,12 @@
     "@id": "https://notes.ross.ch/#/page/Software",
     "@type": [
       "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
     ],
     "https://notes.ross.ch/#/page/sameas": [
       {
@@ -1038,6 +1074,12 @@
     "@id": "https://notes.ross.ch/#/page/University",
     "@type": [
       "https://notes.ross.ch/#/page/Class"
+    ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
     ],
     "https://notes.ross.ch/#/page/sameas": [
       {
