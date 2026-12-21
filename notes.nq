@@ -68,6 +68,7 @@
 <https://notes.ross.ch/#/page/Jens%20Ernstberger> <https://notes.ross.ch/#/page/alumniof> <https://notes.ross.ch/#/page/Technical%20University%20of%20Munich> .
 <https://notes.ross.ch/#/page/Jens%20Ernstberger> <https://schema.org/name> "Jens Ernstberger" .
 <https://notes.ross.ch/#/page/JournalEntry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://notes.ross.ch/#/page/Class> .
+<https://notes.ross.ch/#/page/JournalEntry> <https://notes.ross.ch/#/page/exclude-from-graph-view> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://notes.ross.ch/#/page/JournalEntry> <https://notes.ross.ch/#/page/sameas> <https://schema.org/BlogPosting> .
 <https://notes.ross.ch/#/page/JournalEntry> <https://schema.org/description> "A journal entry" .
 <https://notes.ross.ch/#/page/JournalEntry> <https://schema.org/name> "JournalEntry" .

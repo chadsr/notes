@@ -372,6 +372,12 @@
     "@type": [
       "https://notes.ross.ch/#/page/Class"
     ],
+    "https://notes.ross.ch/#/page/exclude-from-graph-view": [
+      {
+        "@value": "true",
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ],
     "https://notes.ross.ch/#/page/sameas": [
       {
         "@id": "https://schema.org/BlogPosting"
