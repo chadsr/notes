@@ -1,13 +1,12 @@
-amends "hk:/Config.pkl"
+amends "package://github.com/jdx/hk/releases/download/v2.18.0/hk@2.18.0#/Config.pkl"
 
-import "hk:/Builtins.pkl"
-// Using a coding agent? See https://hk.jdx.dev/agents
+import "package://github.com/jdx/hk/releases/download/v2.18.0/hk@2.18.0#/Builtins.pkl"
 
-local linters = new Mapping {
+steps = new Mapping {
   ["mise"] = Builtins.mise
   ["mixed-line-ending"] = Builtins.mixed_line_ending
   ["pkl-format"] = Builtins.pkl_format
-  ["jactionlint"] = Builtins.jactionlint
+  ["arbitre"] = Builtins.arbitre
   // hk doesn't add node_modules/.bin to PATH, so run the project's own tsc through npx
   ["tsc"] = (Builtins.tsc) {
     check = "npx --no-install tsc --noEmit -p {{workspace_indicator}}"
@@ -32,5 +31,3 @@ local linters = new Mapping {
     fix = "cljstyle fix {{files}}"
   }
 }
-
-steps = linters

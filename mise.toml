@@ -1,8 +1,8 @@
 [tools]
+arbitre = "latest"
 biome = "latest"
 cljstyle = "latest"
 hk = "latest"
-jactionlint = "latest"
 pkl = "latest"
 rumdl = "latest"
 taplo = "latest"
